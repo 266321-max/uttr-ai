@@ -1,0 +1,2 @@
+# uttr-ai
+UTTR - YOUR AI. YOUR WORLD
