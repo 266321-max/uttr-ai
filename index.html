@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UTTR | Your AI. Your World.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="logo"><span>U</span> UTTR</div>
+    <button id="newChat">＋ 새 대화</button>
+    <p class="menu-title">WORKSPACE</p>
+    <div class="menu active">✦ UTTR Assistant</div>
+    <div class="menu">◷ 대화 기록</div>
+    <div class="sidebar-bottom">
+      <div class="status">🟡 Preview mode<br><small>AI 서버 연결 전</small></div>
+      <div class="profile">U　UTTR User</div>
+    </div>
+  </aside>
+
+  <main>
+    <header>
+      <span>UTTR</span>
+      <small>● 웹 미리보기</small>
+    </header>
+
+    <section class="welcome" id="welcome">
+      <div class="tag">✦ YOUR AI. YOUR WORLD.</div>
+      <h1>무엇을 도와드릴까요?</h1>
+      <p>아이디어부터 일상 속 궁금증까지,<br>UTTR과 함께 시작해 보세요.</p>
+
+      <div class="suggestions">
+        <button class="suggestion" data-prompt="인공지능이 무엇인지 쉽게 설명해 줘.">
+          ✧ <b>개념 쉽게 설명하기</b>
+          <small>어려운 주제를 쉽게 이해하기</small>
+        </button>
+        <button class="suggestion" data-prompt="새로운 프로젝트 아이디어를 추천해 줘.">
+          ⌁ <b>아이디어 만들기</b>
+          <small>새로운 생각과 가능성 찾기</small>
+        </button>
+        <button class="suggestion" data-prompt="오늘 할 일을 정리하는 방법을 알려 줘.">
+          ☷ <b>계획 세우기</b>
+          <small>할 일을 깔끔하게 정리하기</small>
+        </button>
+      </div>
+    </section>
+
+    <section id="chat"></section>
+
+    <form id="chatForm">
+      <textarea id="prompt" placeholder="UTTR에게 무엇이든 물어보세요..." rows="2"></textarea>
+      <div class="composer-bottom">
+        <small>✦ UTTR Preview</small>
+        <button type="submit" class="send">↑</button>
+      </div>
+    </form>
+
+    <footer>UTTR은 현재 미리보기 버전입니다. 실제 AI 서버는 아직 연결되지 않았습니다.</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
